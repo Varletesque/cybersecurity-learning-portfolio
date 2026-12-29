@@ -1,8 +1,7 @@
-
 # Lab Setup (Lesson 0)
 
 **Student:** Ashlee Venisse R. Fundal
-**Date:** [today's date]
+**Date:** 2026-12-29
 **Hypervisor:** VMware Workstation Pro
 **Host OS:** Windows 11 Home Single Language
 **Host Hardware:** 24GB RAM, AMD Ryzen 7 7435HS, NVIDIA RTX 2050 (4GB)
@@ -22,7 +21,7 @@ home network.
 
 | VM Name | OS | Role | RAM | IP Address | Network Mode |
 |---|---|---|---|---|---|
-| Kali-Linux | Kali Linux | Attacker | [e.g., 4096 MB] | 192.168.85.128 | Host-only |
+| Kali-Linux | Kali Linux | Attacker | [PUT ACTUAL RAM HERE, e.g., 4096 MB] | 192.168.85.128 | Host-only |
 | Metasploitable | Ubuntu 8.04 (Metasploitable 2) | Vulnerable target | 1024 MB | 192.168.85.129 | Host-only |
 
 ---
@@ -74,7 +73,7 @@ Note: These are default lab credentials and are not used anywhere else.
 Store screenshots in `phase-01-it-foundations/screenshots/`:
 
 1. `01-metasploitable-login.png` — Metasploitable login prompt
-2. `02-metasploitable-ifconfig-1.png`,`02-metasploitable-ifconfig-2.png` — `ifconfig` output showing 192.168.85.129
+2. `02-metasploitable-ifconfig-1.png`, `02-metasploitable-ifconfig-2.png` — `ifconfig` output showing 192.168.85.129
 3. `03-kali-ip-a.png` — `ip a` output showing 192.168.85.128
 4. `04-ping-success.png` — Kali pinging Metasploitable successfully
 5. `05-dvwa-login.png` — DVWA login page in Kali browser
