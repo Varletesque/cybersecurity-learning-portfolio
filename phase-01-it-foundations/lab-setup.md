@@ -63,9 +63,9 @@ Note: These are default lab credentials and are not used anywhere else.
 | Metasploitable boots | Start VM | Login prompt reached |
 | Metasploitable IP | `ifconfig` | 192.168.85.129 |
 | Kali IP | `ip a` | 192.168.85.128 |
-| Ping from Kali | `ping -c 3 192.168.85.129` | [PASS/FAIL] |
-| DVWA reachable | Browser → `http://192.168.85.129/dvwa` | [PASS/FAIL] |
-| Snapshot taken | VM → Snapshot → `clean-install` | [PASS/FAIL] |
+| Ping from Kali | `ping -c 3 192.168.85.129` | PASS |
+| DVWA reachable | Browser → `http://192.168.85.129/dvwa` | PASS |
+| Snapshot taken | VM → Snapshot → `clean-install` | PASS |
 
 ---
 
